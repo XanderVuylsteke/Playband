@@ -4,7 +4,7 @@
 
 > **Samen buitenspelen**: onderzoek bij kinderen van 8 tot 12 jaar (WarmTech)
 
-In de discoveryfase onderzocht ik waarom samen buitenspelen niet altijd vanzelf ontstaat. Vooraf wist ik niet of schermen, veiligheid, afstand, afspraken tussen ouders of de beschikbaarheid van vrienden de grootste rol spelen. Ik pakte dit aan met drie methoden en voegde de resultaten samen tot een hoofdprobleem en een ontwerpkans.
+In de discoveryfase onderzochten we waarom samen buitenspelen niet altijd vanzelf ontstaat. Vooraf wisten we niet of schermen, veiligheid, afstand, afspraken tussen ouders of de beschikbaarheid van vrienden de grootste rol spelen. We pakten dit aan met drie methoden en voegden de resultaten samen tot een hoofdprobleem en een ontwerpkans.
 
 ```mermaid
 flowchart LR
@@ -17,7 +17,7 @@ flowchart LR
 
 ## Doelstellingen
 
-Ik wilde begrijpen **wanneer** kinderen buiten spelen, **met wie** ze dat doen en **welke factoren** dit makkelijker of moeilijker maken. De resultaten moeten bruikbaar zijn voor een concept dat kinderen ondersteunt zonder het buitenspelen zelf te vervangen.
+We wilden begrijpen **wanneer** kinderen buiten spelen, **met wie** ze dat doen en **welke factoren** dit makkelijker of moeilijker maken. De resultaten moeten bruikbaar zijn voor een concept dat kinderen ondersteunt zonder het buitenspelen zelf te vervangen.
 
 **Centrale onderzoeksvraag:** *Hoe beleven kinderen van 8 tot 12 jaar buitenspelen in hun vrije tijd, en welke factoren beïnvloeden of en hoe zij buiten met andere kinderen spelen?*
 
@@ -40,13 +40,13 @@ De drie methoden vullen elkaar aan. De literatuur geeft het brede beeld, de inte
 | Semigestructureerde interviews | 4 kinderen (8, 9, 11 en 12 jaar), bij 1 ook een ouder | Ervaringen, gewoonten en drempels in eigen woorden | [Protocol](bijlagen/A_interviewprotocol.pdf) |
 | Benchmarkonderzoek | 10 oplossingen | Functies en ontwerpprincipes vergelijken | [Protocol](bijlagen/H_protocol_benchmark.pdf) |
 
-**Literatuur.** Ik zocht in Google Scholar met bewust brede zoektermen (*outdoor play, children, friends, parents, safety, independent mobility, physical activity, child development*). Daarna selecteerde ik op relevantie voor 8 tot 12 jaar en op bruikbaarheid voor de ontwerpvraag.
+**Literatuur.** We zochten in Google Scholar met bewust brede zoektermen (*outdoor play, children, friends, parents, safety, independent mobility, physical activity, child development*). Daarna selecteerden we op relevantie voor 8 tot 12 jaar en op bruikbaarheid voor de ontwerpvraag.
 
-**Interviews.** De vier interviews duurden 30 tot 35 minuten en vonden thuis plaats. De respondenten koos ik doelgericht uit de primaire doelgroep. In elk gesprek kwamen dezelfde thema's aan bod: vrije tijd, een concreet buitenspeelmoment, vrienden en afspraken, veiligheid, digitale media en mogelijke oplossingen.
+**Interviews.** De vier interviews duurden 30 tot 35 minuten en vonden thuis plaats. De respondenten kozen we doelgericht uit de primaire doelgroep. In elk gesprek kwamen dezelfde thema's aan bod: vrije tijd, een concreet buitenspeelmoment, vrienden en afspraken, veiligheid, digitale media en mogelijke oplossingen.
 
-**Benchmark.** Ik vergeleek digitale en fysieke oplossingen rond speelafspraken, contact, locatie, ouderlijke controle en activiteiten. Per oplossing bekeek ik doelgroep, kernfuncties, gebruik, veiligheid, privacy en de mate waarin ze effectief tot buitenspelen leidt.
+**Benchmark.** We vergeleken digitale en fysieke oplossingen rond speelafspraken, contact, locatie, ouderlijke controle en activiteiten. Per oplossing bekeken we doelgroep, kernfuncties, gebruik, veiligheid, privacy en de mate waarin ze effectief tot buitenspelen leidt.
 
-**Analyse.** Ik ordende de data eerst per methode. Daarna legde ik de thema's naast elkaar (vrienden, toestemming, bereikbaarheid, veiligheid, schermgebruik, afspraken) en formuleerde ik kerninzichten.
+**Analyse.** We ordenden de data eerst per methode. Daarna legden we de thema's naast elkaar (vrienden, toestemming, bereikbaarheid, veiligheid, schermgebruik, afspraken) en formuleerden we kerninzichten.
 
 ## Resultaten
 
@@ -101,7 +101,7 @@ flowchart LR
 
 ## Conclusies & implicaties
 
-De drempel zit niet in motivatie, maar in de stap van *willen spelen* naar *een duidelijke afspraak met bekende kinderen op een aanvaardbare plek*. Daarom kies ik voor een beperkt hulpmiddel in plaats van een nieuwe sociale app. Technologie is een korte brug naar fysiek contact en niet het eindpunt.
+De drempel zit niet in motivatie, maar in de stap van *willen spelen* naar *een duidelijke afspraak met bekende kinderen op een aanvaardbare plek*. Daarom kiezen we voor een beperkt hulpmiddel in plaats van een nieuwe sociale app. Technologie is een korte brug naar fysiek contact en niet het eindpunt.
 
 **Belangrijkste designbeslissingen**
 
@@ -118,8 +118,8 @@ De drempel zit niet in motivatie, maar in de stap van *willen spelen* naar *een 
 
 Zie [design requirements](design_requirements.md) voor de volledige lijst.
 
-**Beperkingen.** Met vier kinderen is de steekproef niet representatief. Alleen bij R.W. stelde ik oudervragen. Privacy, live locatie en toegankelijkheid voor kinderen zonder smartphone of tuin zijn nog onvoldoende onderzocht. Het vervolg bestaat uit meer ouderinterviews, twee à drie vroege concepten met verschillende niveaus van ouderlijke controle en tests van snelheid en begrijpelijkheid met kinderen en ouders.
+**Beperkingen.** Met vier kinderen is de steekproef niet representatief. Alleen bij R.W. stelden we oudervragen. Privacy, live locatie en toegankelijkheid voor kinderen zonder smartphone of tuin zijn nog onvoldoende onderzocht. Het vervolg bestaat uit meer ouderinterviews, twee à drie vroege concepten met verschillende niveaus van ouderlijke controle en tests van snelheid en begrijpelijkheid met kinderen en ouders.
 
 > **Ontwerp niet om kinderen langer met een app bezig te houden, maar om het moment tussen "ik wil spelen" en "we zijn buiten samen" zo klein en haalbaar mogelijk te maken.**
 
-[← Methodologie](methodologie.md) · [Definition →](definition.md)  
+[← Methodologie](methodologie.md) · [Definition →](definition.md)
