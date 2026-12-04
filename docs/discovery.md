@@ -36,9 +36,9 @@ De drie methoden vullen elkaar aan. De literatuur geeft het brede beeld, de inte
 
 | Methode | Omvang | Doel | Protocol |
 |---|---|---|---|
-| Literatuuronderzoek | 16 bronnen | Bestaande kennis over buitenspelen, vrienden, ouders en veiligheid | [Protocol](bijlagen/F_protocol_literatuur.pdf) |
-| Semigestructureerde interviews | 4 kinderen (8, 9, 11 en 12 jaar), bij 1 ook een ouder | Ervaringen, gewoonten en drempels in eigen woorden | [Protocol](bijlagen/A_interviewprotocol.pdf) |
-| Benchmarkonderzoek | 10 oplossingen | Functies en ontwerpprincipes vergelijken | [Protocol](bijlagen/H_protocol_benchmark.pdf) |
+| Literatuuronderzoek | 16 bronnen | Bestaande kennis over buitenspelen, vrienden, ouders en veiligheid | [Protocol](reports%20and%20protocols/1.%20Discovery/Literatuur/Protocol%20Literatuuronderzoek%20Xander%20Vuylsteke.pdf) |
+| Semigestructureerde interviews | 4 kinderen (8, 9, 11 en 12 jaar), bij 1 ook een ouder | Ervaringen, gewoonten en drempels in eigen woorden | [Protocol](reports%20and%20protocols/1.%20Discovery/Interviews/Interview%20Protocol%20Xander%20Vuylsteke.pdf) |
+| Benchmarkonderzoek | 10 oplossingen | Functies en ontwerpprincipes vergelijken | [Protocol](reports%20and%20protocols/1.%20Discovery/Benchmark/Protocol%20Benchmarkonderzoek%20Xander%20Vuylsteke.pdf) |
 
 **Literatuur.** We zochten in Google Scholar met bewust brede zoektermen (*outdoor play, children, friends, parents, safety, independent mobility, physical activity, child development*). Daarna selecteerden we op relevantie voor 8 tot 12 jaar en op bruikbaarheid voor de ontwerpvraag.
 
@@ -50,7 +50,7 @@ De drie methoden vullen elkaar aan. De literatuur geeft het brede beeld, de inte
 
 ## Resultaten
 
-> Dit is een samenvatting. Zie [Rapport literatuur](bijlagen/G_rapport_literatuur.pdf), [uitgewerkte interviews](bijlagen/) en [Rapport benchmark](bijlagen/I_rapport_benchmark.pdf) voor meer detail.
+> D> Dit is een samenvatting. Zie het [rapport literatuuronderzoek](reports%20and%20protocols/1.%20Discovery/Literatuur/Rapport%20literatuuronderzoek%20Xander%20Vuylsteke.pdf), het [rapport interviewonderzoek](reports%20and%20protocols/1.%20Discovery/Interviews/Rapport%20Interviewonderzoek%20Xander%20Vuylsteke.pdf) (met de uitgewerkte interviews [1](reports%20and%20protocols/1.%20Discovery/Interviews/Interview1.pdf), [2](reports%20and%20protocols/1.%20Discovery/Interviews/Interview2.pdf), [3](reports%20and%20protocols/1.%20Discovery/Interviews/Interview3.pdf) en [4](reports%20and%20protocols/1.%20Discovery/Interviews/Interview4.pdf)) en het [rapport benchmarkonderzoek](reports%20and%20protocols/1.%20Discovery/Benchmark/Rapport%20Benchmarkonderzoek%20Xander%20Vuylsteke.pdf) voor meer detail. Het volledige overzicht staat in het [onderzoeksrapport Discovery](reports%20and%20protocols/1.%20Discovery/Onderzoeksrapport_Discovery.pdf).
 
 ### Literatuur
 
