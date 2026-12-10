@@ -5,12 +5,12 @@
 ## Discovery
 
 * Literatuuronderzoek (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+  * [Protocol](/reports%20and%20protocols/1.%20Discovery/Literatuur/Protocol%20Literatuuronderzoek%20Xander%20Vuylsteke.pdf)
+  * [Rapport](/reports%20and%20protocols/1.%20Discovery/Literatuur/Rapport%20literatuuronderzoek%20Xander%20Vuylsteke.pdf)
     
 * Interviews (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+  * [Protocol](/reports%20and%20protocols/1.%20Discovery/Interviews/Interview%20Protocol%20Xander%20Vuylsteke.pdf)
+  * [Rapport](/reports%20and%20protocols/1.%20Discovery/Interviews/Rapport%20Interviewonderzoek%20Xander%20Vuylsteke.pdf)
     
 ## Definition
 
