@@ -52,23 +52,23 @@
 |3.7|Privacy en gegevensgebruik bij kinderen zijn onderzocht voor locatie, berichten en opgeslagen data.|[Discovery: beperkingen][disc-beperkingen]|❌|
 
 <!-- Bronnen -->
-[disc-synthese]: ../reports%20and%20protocols/Onderzoeksrapport_Discovery.pdf#page=11
-[disc-dr]: ../reports%20and%20protocols/Onderzoeksrapport_Discovery.pdf#page=12
-[disc-interviews]: ../reports%20and%20protocols/Onderzoeksrapport_Discovery.pdf#page=8
-[disc-doelgroep]: ../reports%20and%20protocols/Onderzoeksrapport_Discovery.pdf#page=11
-[disc-beperkingen]: ../reports%20and%20protocols/Onderzoeksrapport_Discovery.pdf#page=12
-[w1-nut]: ../reports%20and%20protocols/2.%20Definition/Wave%201/Playband_onderzoeksrapport_wave_1.pdf#page=11
-[w1-draagvorm]: ../reports%20and%20protocols/2.%20Definition/Wave%201/Playband_onderzoeksrapport_wave_1.pdf#page=11
-[w1-signalen]: ../reports%20and%20protocols/2.%20Definition/Wave%201/Playband_onderzoeksrapport_wave_1.pdf#page=13
-[w1-symbolen]: ../reports%20and%20protocols/2.%20Definition/Wave%201/Playband_onderzoeksrapport_wave_1.pdf#page=13
-[w1-nood]: ../reports%20and%20protocols/2.%20Definition/Wave%201/Playband_onderzoeksrapport_wave_1.pdf#page=14
-[w1-ouder]: ../reports%20and%20protocols/2.%20Definition/Wave%201/Playband_onderzoeksrapport_wave_1.pdf#page=15
-[w2-gewicht]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=9
-[w2-breedte]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=9
-[w2-materiaal]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=10
-[w2-sluiting]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=11
-[w2-slot]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=11
-[w2-app]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=12
-[w2-scenario]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=13
-[w2-terugblik]: ../reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=14
+[disc-synthese]: /reports%20and%20protocols/1.%20Discovery/Onderzoeksrapport_Discovery.pdf#page=11
+[disc-dr]: /reports%20and%20protocols/1.%20Discovery/Onderzoeksrapport_Discovery.pdf#page=12
+[disc-interviews]: /reports%20and%20protocols/1.%20Discovery/Onderzoeksrapport_Discovery.pdf#page=8
+[disc-doelgroep]: /reports%20and%20protocols/1.%20Discovery/Onderzoeksrapport_Discovery.pdf#page=11
+[disc-beperkingen]: /reports%20and%20protocols/1.%20Discovery/Onderzoeksrapport_Discovery.pdf#page=12
+[w1-nut]: /reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf#page=11
+[w1-draagvorm]: /reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf#page=11
+[w1-signalen]: /reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf#page=13
+[w1-symbolen]: /reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf#page=13
+[w1-nood]: /reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf#page=14
+[w1-ouder]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_1.pdf#page=15
+[w2-gewicht]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=9
+[w2-breedte]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=9
+[w2-materiaal]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=10
+[w2-sluiting]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=11
+[w2-slot]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=11
+[w2-app]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=12
+[w2-scenario]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=13
+[w2-terugblik]: /reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf#page=14
 [← Conclusie](conclusie.md) · [Bill of Materials →](bom.md)   
