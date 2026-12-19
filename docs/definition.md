@@ -43,13 +43,13 @@ We werkten met **opeenvolgende, laagdrempelige prototypes** en testten telkens m
 | Prototype | Wat we aftoetsen | Design requirement |
 |---|---|---|
 | Storyboard (15 stappen) | Hele afspraak in herkenbare situatie, basis voor de testvragen | alle |
-| Kartonnen draagvormen (ketting, pols, magneet, sleutelhanger, riem) | Bevestigen, blijven zitten, bewegen | E1, E2 |
-| Gsm aan de pols + automatisering | Kleur, trilling en geluid opmerken tijdens het spelen | E3 |
-| Noodbediening (drukknop, schuifje, treklip) vs. bellen | Snelheid en onzekerheid na de hulpvraag | E4 |
-| Papieren appschermen in kartonnen gsm | Volgorde en inhoud van de schermen | E5, E6 |
-| Gewichtjes 30, 40, 50 g · bandjes 10, 20 (30) mm · materialen · 3 sluitingen | Comfort, pasvorm, zelf aan- en afdoen | E1, E2, E8 |
-| 4 bedienbare Figma-versies (stap voor stap, kaart, dashboard, chat) | Overzicht, duidelijkheid, fouten | E9 |
-| Volledig scenario met app en nagebootste meldingen | Terugroepen, bevestigen, zelf vertrekken, SOS | E4, E5, E7 |
+| Kartonnen draagvormen (ketting, pols, magneet, sleutelhanger, riem) | Bevestigen, blijven zitten, bewegen | 2.1-2.4, 2.5-2.7 |
+| Gsm aan de pols + automatisering | Kleur, trilling en geluid opmerken tijdens het spelen | 2.8, 2.9 |
+| Noodbediening (drukknop, schuifje, treklip) vs. bellen | Snelheid en onzekerheid na de hulpvraag | 2.10, 2.11, 3.3 |
+| Papieren appschermen in kartonnen gsm | Volgorde en inhoud van de schermen | 2.12, 2.16, 2,18, 2.19 |
+| Gewichtjes 30, 40, 50 g · bandjes 10, 20 (30) mm · materialen · 3 sluitingen | Comfort, pasvorm, zelf aan- en afdoen | 2.1-2.4, 2.5-2.7 |
+| 4 bedienbare Figma-versies (stap voor stap, kaart, dashboard, chat) | Overzicht, duidelijkheid, fouten | 2.17 |
+| Volledig scenario met app en nagebootste meldingen | Terugroepen, bevestigen, zelf vertrekken, SOS | 2.10, 2.11, 3.3, 2.12, 1.4 |
 
 De tests duurden in wave 2 ongeveer 60 tot 75 minuten, verdeeld over tien onderdelen. Zie de volledige protocollen: [Protocol wave 1](/reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20Invul%20protocol%20wave%201%20-%20Blanco.pdf) en [Protocol wave 2](/reports%20and%20protocols/2.%20Definition/Wave%202/Playband%20Invulprotocol%20Wave%202.pdf).
 

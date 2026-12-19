@@ -107,14 +107,14 @@ De drempel zit niet in motivatie, maar in de stap van *willen spelen* naar *een 
 
 | Beslissing | Onderbouwing | Design requirement |
 |---|---|---|
-| Gesloten netwerk van bekende, door ouders goedgekeurde contacten | Ouders letten op andere gezinnen; onbekenden zijn een risico | DR1 |
-| Beschikbaarheid aangeven in minder dan 10 seconden | Onduidelijkheid in de groepschat is de kerndrempel | DR2 |
-| Speelverzoek = activiteit + tijdstip + plek | Maakt de vraag concreet voor kind en ouder | DR3, DR8 |
-| Ouder keurt eenvoudig goed, wijzigt of weigert | Sluit aan bij hoe afspraken nu verlopen | DR4 |
-| Scherm verdwijnt na bevestiging | Technologie is concurrent én hulpmiddel | DR5 |
-| Vooraf goedgekeurde plekken, ook tuin of thuis bij een vriend | Bereikbaarheid bepaalt de werkelijke speelruimte | DR7, DR10 |
-| Werkt voor minstens twee kinderen | Doel is kinderen samenbrengen | DR6 |
-| Geen live tracking als standaard | Geen enkel kind wenst dit | DR9 |
+| Gesloten netwerk van bekende, door ouders goedgekeurde contacten | Ouders letten op andere gezinnen; onbekenden zijn een risico | 3.1 |
+| Beschikbaarheid aangeven in minder dan 10 seconden | Onduidelijkheid in de groepschat is de kerndrempel | 2.13 |
+| Speelverzoek = activiteit + tijdstip + plek | Maakt de vraag concreet voor kind en ouder | 2.14 |
+| Ouder keurt eenvoudig goed, wijzigt of weigert | Sluit aan bij hoe afspraken nu verlopen | 2.15 |
+| Scherm verdwijnt na bevestiging | Technologie is concurrent én hulpmiddel | 1.3 |
+| Vooraf goedgekeurde plekken, ook tuin of thuis bij een vriend | Bereikbaarheid bepaalt de werkelijke speelruimte | 2.16 |
+| Werkt voor minstens twee kinderen | Doel is kinderen samenbrengen | 2.21 |
+| Geen live tracking als standaard | Geen enkel kind wenst dit | 3.2 |
 
 Zie [design requirements](design_requirements.md) voor de volledige lijst.
 
