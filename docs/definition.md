@@ -2,166 +2,126 @@
 
 # Definition
 
-## 1. Doelstellingen
+> **Playband**: een armband voor het kind en een ouderapp die samen buitenspelen vlotter laten verlopen (WarmTech)
 
-Het doel van de Definition-fase was om de behoeften, verwachtingen en problemen van zowel kinderen als ouders duidelijk in kaart te brengen. Op basis daarvan wilden we de eerste ontwerpkeuzes voor PlayBand onderbouwen en vertalen naar concrete design requirements.
+Uit Discovery bleek dat een speelmoment vaak vastloopt tussen *"ik wil spelen"* en *"we zijn buiten samen"*. In Definition vertaalden we dat naar een concept, **Playband**, en toetsten we de onderdelen ervan in twee testrondes (wave 1 en wave 2) met telkens vier gezinnen.
 
-We vertrokken vanuit het probleem dat kinderen tijdens het buitenspelen niet altijd bereikbaar zijn en dat ouders soms moeite hebben om afspraken en het terugroepen van hun kinderen op te volgen.
+```mermaid
+flowchart LR
+    D[Discovery<br/>DR1 - DR10] --> W1[Wave 1<br/>Wat is nuttig?<br/>4 gezinnen]
+    W1 -->|E1 - E8| W2[Wave 2<br/>Hoe werkt het precies?<br/>4 gezinnen]
+    W2 -->|E1 - E10| W3[Wave 3<br/>Echte band + gebruik thuis]
+```
 
-Om tot een onderbouwd ontwerp te komen, moesten volgende deelvragen beantwoord worden:
+## Doelstellingen
 
-- Welke draagvorm is het meest geschikt voor kinderen tijdens het spelen?
-- Welke eigenschappen zorgen ervoor dat de armband comfortabel en praktisch blijft?
-- Hoe kunnen kinderen meldingen opmerken en correct begrijpen?
-- Hoe moeten kinderen en ouders met elkaar communiceren via de armband en applicatie?
-- Welke informatie heeft een ouder nodig om voldoende vertrouwen te hebben?
-- Welke functies voegen daadwerkelijk waarde toe voor het gezin?
-- Hoe kan het product eenvoudig blijven zonder onnodige handelingen of meldingen?
+In wave 1 wilden we nagaan welke onderdelen van Playband nuttig zijn en waar het concept vragen oproept. In wave 2 bouwden we voort op de gekozen armband en testten we of een gezin Playband zou verkiezen boven de eigen manier van afspreken.
 
-## 2. Materiaal & methoden
+**Deelvragen**
 
-De Definition-fase bestond uit twee opeenvolgende onderzoekswaves. Beide waves omvatten vier afnames met telkens één kind en één ouder (N=4 per wave).
+1. Welke draagvorm past kinderen van 9 tot 12 jaar tijdens het spelen?
+2. Welke signalen (kleur, trilling, geluid, symbool) merkt en begrijpt een kind tijdens het spelen?
+3. Is een noodbediening sneller dan bellen, en wat blijft er onduidelijk na het indrukken?
+4. Welk gewicht, welke breedte, welk materiaal en welke sluiting zijn comfortabel?
+5. Is er een slot nodig?
+6. Welke indeling van de ouderapp is het duidelijkst?
+7. Lukt een volledige speelafspraak, van afspreken tot thuiskomen, en voegt Playband iets toe voor het gezin?
 
-### Wave 1 – Verkennen van het concept
+## Materiaal & methoden
 
-In de eerste wave onderzochten we de algemene richting van PlayBand. De kinderen waren tussen 9 en 12 jaar oud. We gebruikten verschillende eenvoudige prototypes om de belangrijkste onderdelen van het concept af te toetsen.
+We werkten met **opeenvolgende, laagdrempelige prototypes** en testten telkens met een kind en een ouder samen. In beide waves gebruikten we de **Wizard of Oz-techniek**: de deelnemer bedient wat een werkend product lijkt, terwijl wij signalen en meldingen achter de schermen aansturen. Zo toetsten we gebruik en begrip zonder eerst elektronica te bouwen.
 
-| Prototype | Wat werd onderzocht? | Link met design requirements |
+| | Wave 1 | Wave 2 |
 |---|---|---|
-| Storyboard | Het volledige gebruiksscenario van afspreken tot thuiskomen. | E4, E5, E6, E7 |
-| Kartonnen draagmodellen | Verschillende draagvormen zoals een armband, ketting, ring, magneet en sleutelhanger. | E1, E2, E8 |
-| Papieren appschermen | De schermindeling, communicatie en informatiebehoefte van ouders. | E4, E5, E6, E7 |
-| Signaalprototypes | Herkenbaarheid van kleuren, symbolen, geluid en trillingen. | E3 |
-| Noodbediening | Vergelijking tussen een noodknop en bellen via een gsm. | E3, E4 |
+| Deelnemers | 4 kinderen (9, 10, 11, 12 jaar) + ouder | 4 kinderen (9, 11, 11, 12 jaar) + ouder |
+| Periode | 18 tot 26 november 2026 | 8 tot 16 december 2026 |
+| Focus | Concept, draagvorm, signalen, nood, app | Armbandparameters, appversies, volledig scenario |
+| Analyse | Per onderdeel: wat komt terug, waar verschillen gezinnen? | Idem, plus vergelijking met de huidige aanpak van het gezin |
 
-Bij de signaaltesten werd een smartphone rond de pols gebruikt om de toekomstige armband na te bootsen. Met behulp van een tweede smartphone werden signalen manueel geactiveerd. Ook de papieren applicatietest werkte volgens het Wizard of Oz-principe: onderzoekers wisselden handmatig de schermen om een werkende applicatie te simuleren.
+### Prototypes en wat ze aftoetsen
 
-### Wave 2 – Verfijnen en aftoetsen
-
-In de tweede wave bouwden we verder op de resultaten van wave 1. De armband werd als voorkeursvorm behouden en verder onderzocht. De kinderen waren tussen 9 en 12 jaar oud.
-
-| Prototype | Wat werd onderzocht? | Link met design requirements |
+| Prototype | Wat we aftoetsen | Design requirement |
 |---|---|---|
-| Gewichtmodellen (30, 40 en 50 g) | Comfort tijdens een korte spelactiviteit. | E1 |
-| Bandjes (10, 20 en 30 mm) | Breedte, bewegingsvrijheid en stevigheid. | E1 |
-| Materiaalstalen | Comfort en geschiktheid van kunststof, rubber, stof, leer en metaal. | E1, E10 |
-| Verschillende sluitingen | Zelfstandig aan- en uitdoen van een horlogegesp, kliksluiting en klittenband. | E2, E8 |
-| Vier Figma-appversies | Gebruiksvriendelijkheid, overzicht en informatievoorziening voor ouders. | E4, E5, E6, E7, E9 |
-| Volledig gebruiksscenario | Het doorlopen van een volledige speelafspraak, inclusief terugroepen en hulp vragen. | E3, E4, E5, E6, E7 |
+| Storyboard (15 stappen) | Hele afspraak in herkenbare situatie, basis voor de testvragen | alle |
+| Kartonnen draagvormen (ketting, pols, magneet, sleutelhanger, riem) | Bevestigen, blijven zitten, bewegen | E1, E2 |
+| Gsm aan de pols + automatisering | Kleur, trilling en geluid opmerken tijdens het spelen | E3 |
+| Noodbediening (drukknop, schuifje, treklip) vs. bellen | Snelheid en onzekerheid na de hulpvraag | E4 |
+| Papieren appschermen in kartonnen gsm | Volgorde en inhoud van de schermen | E5, E6 |
+| Gewichtjes 30, 40, 50 g · bandjes 10, 20 (30) mm · materialen · 3 sluitingen | Comfort, pasvorm, zelf aan- en afdoen | E1, E2, E8 |
+| 4 bedienbare Figma-versies (stap voor stap, kaart, dashboard, chat) | Overzicht, duidelijkheid, fouten | E9 |
+| Volledig scenario met app en nagebootste meldingen | Terugroepen, bevestigen, zelf vertrekken, SOS | E4, E5, E7 |
 
-De vier Figma-versies hadden elk een andere interface:
+De tests duurden in wave 2 ongeveer 60 tot 75 minuten, verdeeld over tien onderdelen. Zie de volledige protocollen: [Protocol wave 1](/reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20Invul%20protocol%20wave%201%20-%20Blanco.pdf) en [Protocol wave 2](/reports%20and%20protocols/2.%20Definition/Wave%202/Playband%20Invulprotocol%20Wave%202.pdf).
 
-1. Een stapsgewijze weergave van de speelafspraak.
-2. Een kaartgerichte interface om speelplekken te kiezen.
-3. Een dashboard met de belangrijkste informatie.
-4. Een chatgerichte interface om samen een afspraak te maken.
+## Resultaten
 
-De app werd bedienbaar gemaakt in Figma. De reacties van de armband werden achter de schermen door ons geactiveerd. Zo konden we de volledige interactie testen zonder een technisch afgewerkt product te moeten bouwen.
+> Samenvatting. Zie [rapport wave 1](/reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf) en [rapport wave 2](/reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf) voor het volledige detail.
 
-Meer informatie over de uitgevoerde testen en de exacte testopstellingen vind je in de volledige onderzoeksprotocollen:
+### Wave 1: concept en signalen
 
-- [Protocol wave 1](/reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20Invul%20protocol%20wave%201%20-%20Blanco.pdf)
-- [Protocol wave 2](/reports%20and%20protocols/2.%20Definition/Wave%202/Playband%20Invulprotocol%20Wave%202.pdf)
+- **Armband:** bij alle vier de kinderen de eindkeuze. De alternatieven vielen af: een ketting hangt los, een riemclip verdwijnt onder een trui, een ring hindert bij balspel.
+- **Trilling** werd in alle vier de afnames opgemerkt. Geluid werd twee keer gemist en schermsignaal alleen twee keer.
+- **Kleuren en symbolen** worden niet door elk kind gelijk gelezen. Rood wordt gelezen als "stop of gevaar", wat botst met rood als gewone onderwegstatus. Het huisje met pijl (B6) werd in alle afnames met naar huis gekoppeld.
+- **Noodknop vs. bellen:** de knop is veel sneller, maar de kinderen vragen zich af of de ouder het gezien heeft.
 
-## 3. Resultaten
+| Kind | Gsm (s) | Noodknop (s) |
+|---|:---:|:---:|
+| RWCD | 20 | direct |
+| PLHC | 45 | direct |
+| JV | 21 | 5 |
+| TV | 17 | 3 |
 
-De twee onderzoekswaves leverden verschillende inzichten op die rechtstreeks invloed hadden op de verdere ontwikkeling van PlayBand.
+*We meten de activering van de hulpvraag, niet wanneer de ouder reageert.*
 
-### Draagbaarheid van de armband
+- **Nut verschilt per gezin:** terugroepen bespaart bij PLHC een verplaatsing, bij JV helpt een signaal tijdens het voetballen, de ouder van TV vindt het nu niet echt nodig.
 
-Uit wave 1 bleek dat alle vier de kinderen de armband verkozen boven de andere draagvormen. In wave 2 werd deze keuze verder onderzocht.
+### Wave 2: armband
 
-- **Gewicht:** 40 gram werd als streefgewicht gekozen. 50 gram geldt als voorlopige bovengrens.
-- **Breedte:** 20 mm werd de voorkeursrichting. 10 mm blijft een mogelijk alternatief.
-- **Materiaal:** alle vier de kinderen verkozen kunststof of rubber.
-- **Sluiting:** de horlogegesp kreeg de meeste voorkeur. Een stevige kliksluiting blijft een alternatief. Klittenband werd door niemand gekozen.
-
-<!-- FOTO PLAATSEN: Vergelijking van de geteste materialen, gewichten en sluitingen uit wave 2. -->
-
-### Herkenbaarheid van signalen
-
-Tijdens wave 1 bleek dat een visueel signaal alleen regelmatig gemist werd. Trillingen werden door alle vier de kinderen opgemerkt. Geluid werkte eveneens, maar kon voor sommige kinderen onaangenaam of onverwacht zijn.
-
-Daarnaast bleek dat kleuren en symbolen niet altijd dezelfde betekenis hebben voor kinderen. Een concreet symbool dat een handeling voorstelt, zoals naar huis gaan, bleek duidelijker.
-
-<!-- FIGUUR PLAATSEN: Grafiek met de resultaten van de signaaltesten (scherm, trilling en geluid). -->
-
-### Gebruiksvriendelijkheid van de applicatie
-
-De resultaten van wave 2 toonden aan dat versie 1, met een stapsgewijze weergave van de speelafspraak, het duidelijkst was. Drie ouders verkozen deze versie of kozen ze samen met een andere versie.
-
-De andere versies leverden wel interessante elementen op:
-
-- De kaartweergave maakte speelplekken duidelijker.
-- Het dashboard toonde nuttige informatie zoals batterijpercentage en de laatste melding.
-- De chatinterface werd door drie ouders als minst duidelijk ervaren.
-
-Ook het volledige gebruiksscenario werd succesvol doorlopen. Alle vier de gezinnen konden de zes stappen zonder grote problemen uitvoeren. Vooral de bevestiging dat het kind een terugroepverzoek gezien heeft, werd gewaardeerd.
-
-<!-- FIGUUR PLAATSEN: De vier Figma-versies naast elkaar (rapport wave 2, pagina 7). -->
-
-### Meerwaarde voor het gezin
-
-De resultaten tonen dat PlayBand vooral nuttig kan zijn tijdens bestaande speelafspraken. Het terugroepen van kinderen en het opvolgen van hun status vormen de belangrijkste meerwaarde.
-
-Beide gezinnen die de volledige terugblik invulden (N=2), zagen mogelijkheden om PlayBand te gebruiken. Toch verschilt de behoefte per gezin. Sommige gezinnen hebben al een goede manier om afspraken te maken en ervaren daardoor minder meerwaarde.
-
-De testen brachten ook enkele aandachtspunten aan het licht: batterijstatus, verbindingsproblemen, meldingen bij het verlaten van een speelzone en het onderhoud van de armband.
-
-De volledige resultaten, observaties en analyses zijn terug te vinden in de onderzoeksrapporten:
-
-- [Rapport wave 1](/reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf)
-- [Rapport wave 2](/reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf)
-
-## 4. Conclusies & implicaties
-
-Op basis van beide onderzoekswaves werden de volgende belangrijke ontwerpbeslissingen genomen. Deze werden vertaald naar de design requirements.
-
-| Design requirement | Conclusie en ontwerpbeslissing |
+| Onderdeel | Uitkomst |
 |---|---|
-| **E1 – Draagbaar tijdens spelen** | Een armband van ongeveer 20 mm breed, vervaardigd uit kunststof of rubber. Streefgewicht maximaal 40 g, met 50 g als voorlopige bovengrens. |
-| **E2 – Zelf passend maken** | De armband moet zelfstandig aan- en uitgedaan kunnen worden. Een horlogegesp of stevige kliksluiting wordt verder uitgewerkt. |
-| **E3 – Aandacht en betekenis** | Trillingen worden verder onderzocht als aandachtssignaal. De betekenis van signalen moet duidelijk zijn en niet uitsluitend afhankelijk zijn van kleur. |
-| **E4 – Reactie na hulpvraag** | Het systeem moet duidelijk aangeven wanneer een hulpvraag geregistreerd en verstuurd is en wanneer de ouder reageert. |
-| **E5 – Terugkoppeling bij terugroepen** | Het kind moet kunnen bevestigen dat het een terugroepverzoek gezien heeft. De ouder moet ook kunnen zien of het kind daadwerkelijk vertrekt. |
-| **E6 – Eerlijke locatie-informatie** | Locatiegegevens moeten correct en voldoende actueel weergegeven worden. Ook de duur buiten een speelzone kan relevant zijn. |
-| **E7 – Toegevoegde waarde** | De belangrijkste meerwaarde ligt bij het opvolgen en aanpassen van bestaande speelafspraken. Het gebruik moet beperkt blijven tot relevante momenten. |
-| **E8 – Kind houdt eigen inbreng** | Het kind moet zelf invloed hebben op het dragen en afdoen van de armband. Een extra slot wordt geen verplichte functie. |
-| **E9 – Overzichtelijke ouderapp** | De stapsgewijze interface van versie 1 wordt de basis, aangevuld met een kaart, batterijstatus, laatste melding en een overzichtelijke statusweergave. |
-| **E10 – Onderhoudsvriendelijk** | Het materiaal en de sluiting moeten bestand zijn tegen vuil, slijtage en dagelijks gebruik en eenvoudig te reinigen zijn. |
+| Gewicht | Comfort 4,75 (30 g), 4,63 (40 g), 4,00 (50 g). 50 g valt op, maar is niet storend. |
+| Breedte | 10 en 20 mm scoren gelijk (4,0), 30 mm lager (2,5). |
+| Materiaal | Alle vier kiezen kunststof of rubber. Stof schuift, metaal is koud. |
+| Sluiting | Horlogegesp bij 3 kinderen favoriet, klik bij 1, klittenband bij niemand. |
+| Slot | Geen eenduidig beeld: wat het oplost verschilt per gezin. |
 
-### Eindbesluit
+```mermaid
+xychart-beta
+    title "Gemiddeld comfort per gewicht (1-5)"
+    x-axis ["30 g", "40 g", "50 g"]
+    y-axis "Score" 3 --> 5
+    bar [4.75, 4.63, 4.0]
+```
 
-De Definition-fase bevestigde de richting van PlayBand: een combinatie van een draagbare armband en een overzichtelijke ouderapp die communicatie tijdens het buitenspelen eenvoudiger maakt.
+### Wave 2: app en scenario
 
-De belangrijkste ontwerpkeuzes liggen vast, maar enkele aspecten vragen nog verdere validatie. Zo moet het comfort van de volledige armband over een langere periode getest worden, moeten de signalen op een echte werkende band onderzocht worden en moet de meerwaarde in dagelijks gebruik verder aangetoond worden.
+Versie 1 (stap voor stap) werd door drie ouders gekozen of gedeeld gekozen en door de vierde als tweede keuze. Versie 4 (chat) werd door drie ouders als minst duidelijk ervaren omdat het aanvoelt als praten met iemand. Alle zes scenariostappen lukten bij alle gezinnen. Ouders waarderen de bevestiging dat het kind het verzoek gezien heeft. Eén ouder vindt "thuiskomen melden" overbodig.
 
-De resultaten van deze fase vormen de basis voor de verdere uitwerking en prototyping van PlayBand.
+Bij de terugblik (alleen JV en TV ingevuld) zien beide gezinnen nut, maar beperkt tot bepaalde momenten:
+> *"Zouden het zeker gebruiken."* (JV)
+> *"Zien het nut wel in."* (TV)
 
----
+## Conclusies & implicaties
 
-## Overzicht onderzoeksproces
+Voorkeuren zijn geen bewijs van gedrag: we testten kort, met vier gezinnen en zonder elektronica. De winst van Playband zit vooral bij **contact tijdens het spelen** en het **aanpassen van een bestaande afspraak**, niet zomaar bij méér zelfstandigheid.
 
-<!-- SCHEMA PLAATSEN: Onderzoeksflow van de Definition-fase -->
+**Belangrijkste designbeslissingen**
 
-Wave 1
-   |
-   v
-Eerste inzichten en behoeften
-   |
-   v
-Eerste ontwerpkeuzes
-   |
-   v
-Wave 2
-   |
-   v
-Validatie en verfijning
-   |
-   v
-Design requirements
-   |
-   v
-Verdere ontwikkeling van PlayBand
+| Beslissing | Onderbouwing | Design requirement |
+|---|---|---|
+| Armband, 20 mm, kunststof of rubber | 4/4 kiezen armband, 20 mm als compromis tussen stevigheid en vrijheid | E1 |
+| Totaalgewicht liefst ≤ 40 g, nooit > 50 g | Comfort daalt bij 50 g, geen echte hinder | E1 |
+| Horlogegesp of stevige klik, geen klittenband | Niemand kiest klittenband, het komt los | E2, E10 |
+| Geen slot als eis, wel stevige sluiting | Kinderen willen thuis zelf afdoen | E8 |
+| Trilling als aandachtssignaal, gekoppeld aan een concrete boodschap | Trilling 4/4 opgemerkt, kleur en symbool verschillend gelezen | E3 |
+| Knop met feedback: geregistreerd, verstuurd, ouder reageert | Onzekerheid na de knop bij alle kinderen | E4, E5 |
+| Appversie 1 als basis, aangevuld met kaart, batterij, laatste melding en zonemelding | Gekozen door de meeste ouders, elementen uit 2, 3 en 4 gemist | E6, E9 |
+| Tweede keer terugroepen mogelijk | Gevraagd door een ouder | E5 |
+
+Volledige lijst: zie de [design requirements](design_requirements.md).
+
+**Nog open voor wave 3:** signalen op de echte band, comfort over een volledige speeldag, een gerichte vergelijking van de sluitingen (de gesp is bij jongere kinderen moeilijker) en gebruik thuis over meerdere dagen.
+
+[← Discovery](discovery.md) · [Development →](development.md)
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   
