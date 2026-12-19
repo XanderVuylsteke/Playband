@@ -19,7 +19,7 @@
   * [Rapport](/reports%20and%20protocols/2.%20Definition/Wave%201/Playband%20onderzoeksrapport%20wave%201.pdf)
     
 * User testing wave 2 (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+  * [Protocol](/reports%20and%20protocols/2.%20Definition/Wave%202/Playband%20Invulprotocol%20Wave%202.pdf)
+  * [Rapport](/reports%20and%20protocols/2.%20Definition/Wave%202/Playband_onderzoeksrapport_wave_2.pdf)
 
   [← Noot inzake het gebruik van AI](ai.md) · [Licentie →](licentie.md) 
