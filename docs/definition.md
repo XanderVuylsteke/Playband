@@ -109,14 +109,14 @@ Voorkeuren zijn geen bewijs van gedrag: we testten kort, met vier gezinnen en zo
 
 | Beslissing | Onderbouwing | Design requirement |
 |---|---|---|
-| Armband, 20 mm, kunststof of rubber | 4/4 kiezen armband, 20 mm als compromis tussen stevigheid en vrijheid | E1 |
-| Totaalgewicht liefst ≤ 40 g, nooit > 50 g | Comfort daalt bij 50 g, geen echte hinder | E1 |
-| Horlogegesp of stevige klik, geen klittenband | Niemand kiest klittenband, het komt los | E2, E10 |
-| Geen slot als eis, wel stevige sluiting | Kinderen willen thuis zelf afdoen | E8 |
-| Trilling als aandachtssignaal, gekoppeld aan een concrete boodschap | Trilling 4/4 opgemerkt, kleur en symbool verschillend gelezen | E3 |
-| Knop met feedback: geregistreerd, verstuurd, ouder reageert | Onzekerheid na de knop bij alle kinderen | E4, E5 |
-| Appversie 1 als basis, aangevuld met kaart, batterij, laatste melding en zonemelding | Gekozen door de meeste ouders, elementen uit 2, 3 en 4 gemist | E6, E9 |
-| Tweede keer terugroepen mogelijk | Gevraagd door een ouder | E5 |
+| Armband, 20 mm, kunststof of rubber | 4/4 kiezen armband, 20 mm als compromis tussen stevigheid en vrijheid | 2.1-2.4 |
+| Totaalgewicht liefst ≤ 40 g, nooit > 50 g | Comfort daalt bij 50 g, geen echte hinder | 2.1-2.4 |
+| Horlogegesp of stevige klik, geen klittenband | Niemand kiest klittenband, het komt los | 2.5-2.7, 2.22 |
+| Geen slot als eis, wel stevige sluiting | Kinderen willen thuis zelf afdoen |  |
+| Trilling als aandachtssignaal, gekoppeld aan een concrete boodschap | Trilling 4/4 opgemerkt, kleur en symbool verschillend gelezen | 2.8, 2.9 |
+| Knop met feedback: geregistreerd, verstuurd, ouder reageert | Onzekerheid na de knop bij alle kinderen | 2.10, 2.11, 3.3, 2.12 |
+| Appversie 1 als basis, aangevuld met kaart, batterij, laatste melding en zonemelding | Gekozen door de meeste ouders, elementen uit 2, 3 en 4 gemist | 2.16, 2.18, 2.19, 2.17 |
+| Tweede keer terugroepen mogelijk | Gevraagd door een ouder | 2.12 |
 
 Volledige lijst: zie de [design requirements](design_requirements.md).
 
