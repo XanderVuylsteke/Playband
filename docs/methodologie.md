@@ -35,6 +35,5 @@ We volgden de **Double Diamond** (divergeren, dan convergeren) en het **NPD-mode
 
 Zie [Discovery](discovery.md) en [Definition](definition.md) voor de resultaten.
 
-[← Samenvatting](README.md) · [Discovery →](discovery.md)  
 
 [← Introductie](introductie.md) · [Discovery →](discovery.md)   
